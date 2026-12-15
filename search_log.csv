@@ -1,0 +1,11 @@
+platform,date,query,filters,records
+Consensus (broad),2026-11,"AI literacy and university adaptation",none,"3.6 M; 468 eligible; 122 included (tool-reported)"
+Consensus (gaps),2026-11,"leadership, funding, culture, quality assurance, student voice, whole-institution programmes, faculty development, European evidence, readiness",2022-2026,"11,635; 49; 20"
+Consensus (programmes),2026-11,"evaluated faculty programmes, university-wide courses, European surveys, workload, assessment redesign, funding",2022-2026,"1.44 M; 122; 20"
+Google Scholar,2026-11,"(""generative AI"" OR ChatGPT) AND (university OR ""higher education"") AND (institutional capacity OR readiness OR policy) AND (teaching OR assessment OR faculty development OR curriculum)",none,top results screened
+Crossref,2026-11,"generative AI higher education institutional readiness policy faculty development",articles from 2023,"2.07 M; 15 screened"
+Europe PMC,2026-11,"""generative AI"" AND ""higher education"" AND (policy OR institutional OR faculty)",none,"11,001; 10 screened"
+"ERIC, DOAJ, arXiv (discovery only)",2026-11,"generative AI higher education institutional policy faculty training; generative AI universities institutional capacity governance teaching",none,see paper Table I
+IEEE Xplore,2026-11,"""generative AI"" ""higher education"" institutional faculty training",2024-2026,25
+Portuguese repositories,2026-11,"RCAAP and Lisbon, Porto, Coimbra, Minho, NOVA repositories; one Portuguese-language query",none,national report found
+Web search,2026-11,"institutional leadership strategy; quality assurance guidance (TEQSA, QAA, ENQA); institutional readiness",none,see paper Table I
